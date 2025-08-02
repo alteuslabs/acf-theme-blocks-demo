@@ -1,0 +1,14 @@
+{
+  "name": "custom-namespace/block-image",
+  "title": "Image Block",
+  "description": "A custom image block that uses ACF fields.",
+  "category": "formatting",
+  "style": ["file:./template.css"],
+  "acf": {
+    "mode": "edit",
+    "renderTemplate": "./template.php"
+  },
+  "icon": {
+    "src": "embed-photo"
+  }
+}

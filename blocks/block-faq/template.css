@@ -1,0 +1,6 @@
+.block-faq {
+  font-family: 'Roboto', sans-serif;
+}
+.block-faq-answer:not(.open) {
+  display: none;
+}

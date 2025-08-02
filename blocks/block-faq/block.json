@@ -1,0 +1,15 @@
+{
+  "name": "custom-namespace/block-faq",
+  "title": "FAQ Block",
+  "description": "A custom faq block that uses ACF fields.",
+  "category": "formatting",
+  "style": ["file:./template.css"],
+  "script": "file:./template.js",
+  "acf": {
+    "mode": "edit",
+    "renderTemplate": "./template.php"
+  },
+  "icon": {
+    "src": "list-view"
+  }
+}

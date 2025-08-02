@@ -1,0 +1,9 @@
+.block-image :where(img) {
+  border-radius: 14px;
+  max-width: 600px;
+}
+
+.block-image :where(figcaption) {
+  font-size: 1.25rem;
+  font-family: 'Roboto', sans-serif;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "custom-namespace/block-review",
+  "title": "Review Block",
+  "description": "A custom review block that uses ACF fields.",
+  "category": "formatting",
+  "style": ["file:./template.css"],
+  "acf": {
+    "mode": "edit",
+    "renderTemplate": "./template.php"
+  },
+  "icon": {
+    "src": "format-quote"
+  }
+}
